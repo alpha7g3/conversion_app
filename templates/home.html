@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>conversion_app</title>
+</head>
+<body style="margin:0; font-family:Arial, sans-serif;
+             background: linear-gradient(to bottom right, #ff9800, #001f3f);
+             color:white;">
+
+     <h1 style="text-align:center; color:#2c3e50; font-family:Arial, sans-serif;">
+  BROKit
+      </h1>
+      <img src="static/pic.png" alt="Notes Image"
+     style="display:block; margin:20px auto; width:300px; height:auto; border-radius:10px;">
+    <h2 style="text-align:centre,color:#16a085;" >
+        Your all-in-one file converter and quick notes pad.
+    </h2>
+       <p style="text-align:centre,font-size:16px;color:#e0ffff;">
+           Upload a file, convert it to the format you need ,or jot down notes
+       </p>
+
+     <div style="text-align:center; margin-top:25px;">
+         <form action="/convert" method="post" enctype="multipart/form-data" style="text-align:center; margin-top:20px;">
+  <input type="file" name="uploaded_file" required>
+  <select name="format">
+    <option value="pdf">Convert to PDF</option>
+  </select>
+   <button style="background:#3498db; color:white; padding:10px 20px; border:none; border-radius:5px;">
+  Convert File
+</button>
+</form>
+
+
+<button style="background:#2ecc71; color:white; padding:10px 20px; border:none; border-radius:5px; margin-left:10px;">
+  Add Notes
+</button>
+     </div>
+
+</body>
+</html>
